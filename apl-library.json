@@ -1,0 +1,20 @@
+{
+  "name": "nodriver",
+  "package": "nodriver",
+  "version": "1.0.0",
+  "title": "مكتبة nodriver — مكتبة nodriver للغة APL للغة APL",
+  "description": "مكتبة nodriver للغة APL. كلمات عربية للغة APL تلف حزمة nodriver.",
+  "entry": "nodriver_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nodriver"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nodriver"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nodriver"
+}
