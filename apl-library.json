@@ -3,7 +3,7 @@
  "package": "nodriver",
  "version": "1.0.0",
  "title": "مكتبة nodriver للغة APL",
- "description": "مكتبة nodriver للغة APL. كلمات عربية للغة APL تلف حزمة nodriver.",
+ "description": "أتمتة المتصفح مباشرة عبر بروتوكول CDP بأسماء عربية: الأوامر والنقر والتنقّل.",
  "entry": "nodriver_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
